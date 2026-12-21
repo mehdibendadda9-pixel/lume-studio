@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ArrowDown, ArrowUpRight, Menu, X } from "lucide-react";
+import { ArrowDown, ArrowUp, ArrowUpRight, Menu, X } from "lucide-react";
 
 const capabilities = [
   ["01", "Digital", "Websites & digital experiences"],
